@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/women-health/static/css/main.e36e9de9.css",
+    "main.js": "/women-health/static/js/main.d9fe4d93.js",
+    "static/js/453.0caf6483.chunk.js": "/women-health/static/js/453.0caf6483.chunk.js",
+    "static/media/IMG_0205.png": "/women-health/static/media/IMG_0205.9a7278181460349f3a9a.png",
+    "static/media/IMG_0204.png": "/women-health/static/media/IMG_0204.983610f257bb52f4b1a5.png",
+    "static/media/IMG_0202.png": "/women-health/static/media/IMG_0202.574698d73f7da5b22947.png",
+    "static/media/IMG_0201.png": "/women-health/static/media/IMG_0201.f250e84b931bdd261fbc.png",
+    "static/media/hero.jpeg": "/women-health/static/media/hero.a09adb1f73cdf92af13e.jpeg",
+    "static/media/biology-1.png": "/women-health/static/media/biology-1.2d19a7074fe9f101e775.png",
+    "static/media/qr.jpeg": "/women-health/static/media/qr.b6fb286d5d088d9d0091.jpeg",
+    "index.html": "/women-health/index.html",
+    "main.e36e9de9.css.map": "/women-health/static/css/main.e36e9de9.css.map",
+    "main.d9fe4d93.js.map": "/women-health/static/js/main.d9fe4d93.js.map",
+    "453.0caf6483.chunk.js.map": "/women-health/static/js/453.0caf6483.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e36e9de9.css",
+    "static/js/main.d9fe4d93.js"
+  ]
+}
